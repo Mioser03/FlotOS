@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flot Feedback</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;padding:24px 18px;
+ background:#10121b;color:#fff;
+ font-family:Arial,sans-serif
+}
+header{text-align:center;padding:25px 0}
+.logo{font-size:38px;font-weight:bold;color:#8b9cff}
+h1{margin:8px 0}
+p{color:#aeb4c8}
+form{max-width:480px;margin:auto}
+label{display:block;margin:18px 0 8px}
+input,select,textarea{
+ width:100%;padding:14px;border:1px solid #34394d;
+ border-radius:12px;background:#1c2030;color:white;
+ font-size:15px
+}
+textarea{min-height:120px;resize:vertical}
+button{
+ width:100%;padding:15px;margin-top:22px;
+ border:0;border-radius:13px;
+ background:#7187ff;color:white;
+ font-size:16px;font-weight:bold
+}
+footer{text-align:center;color:#777;margin-top:30px}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">FLOT OS</div>
+<h1>Flot Feedback</h1>
+<p>Ayúdanos a mejorar nuestro sistema.</p>
+</header>
+<form id="report">
+<label>Modelo del dispositivo</label>
+<input name="device" required placeholder="Ej. Moto G04s">
+
+<label>Versión de Flot OS</label>
+<input name="version" required placeholder="Ej. Alpha 0.1">
+
+<label>Tipo de problema</label>
+<select name="type">
+<option>Interfaz</option>
+<option>Rendimiento</option>
+<option>Conectividad</option>
+<option>Telefonía</option>
+<option>Aplicaciones</option>
+<option>Otro</option>
+</select>
+
+<label>Describe el error</label>
+<textarea name="description" required
+placeholder="¿Qué ocurrió? ¿Cómo podemos reproducirlo?"></textarea>
+
+<button type="submit">Generar reporte</button>
+</form>
+<footer>Flot OS · Construido para la comunidad</footer>
+<script>
+document.getElementById('report').onsubmit=async function(e){
+ e.preventDefault();
+ const f=new FormData(this);
+ const report=[
+ 'FLOT OS - REPORTE DE ERROR',
+ 'Dispositivo: '+f.get('device'),
+ 'Versión: '+f.get('version'),
+ 'Categoría: '+f.get('type'),
+ 'Descripción: '+f.get('description')
+ ].join('\n');
+ try{
+ await navigator.clipboard.writeText(report);
+ alert('Reporte copiado. Ya puedes enviarlo al equipo Flot OS.');
+ }catch(err){
+ alert(report);
+ }
+};
+</script>
+</body>
+</html>
