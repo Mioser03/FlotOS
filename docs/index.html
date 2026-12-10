@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flot OS | Beyond Android</title>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+
+body{
+ background:#090b13;
+ color:white;
+ font-family:Arial,sans-serif;
+}
+
+nav{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ padding:22px 8%;
+ background:#0d101b;
+}
+
+.logo{
+ font-size:23px;
+ font-weight:bold;
+ color:#91a4ff;
+}
+
+nav a{
+ color:#c4c9dc;
+ text-decoration:none;
+ margin-left:20px;
+ font-size:14px;
+}
+
+.hero{
+ text-align:center;
+ padding:110px 20px 100px;
+ background:radial-gradient(
+ circle at top,#27345e 0%,#11182c 35%,#090b13 75%
+ );
+}
+
+.tag{
+ color:#9aabff;
+ font-size:13px;
+ letter-spacing:3px;
+}
+
+h1{
+ font-size:clamp(45px,9vw,85px);
+ margin:25px 0;
+}
+
+.hero p{
+ color:#b4bdd5;
+ max-width:550px;
+ margin:auto;
+ line-height:1.7;
+}
+
+.btn{
+ display:inline-block;
+ margin:30px 8px 0;
+ padding:14px 24px;
+ border-radius:30px;
+ background:#7187ff;
+ color:white;
+ text-decoration:none;
+ font-weight:bold;
+}
+
+.btn.secondary{
+ background:#20263b;
+}
+
+section{
+ padding:65px 8%;
+ text-align:center;
+}
+
+h2{
+ font-size:32px;
+ margin-bottom:18px;
+}
+
+.subtitle{
+ color:#aab2c8;
+ margin-bottom:35px;
+}
+
+.cards{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+ gap:18px;
+}
+
+.card{
+ background:#151a29;
+ border:1px solid #272e43;
+ padding:27px;
+ border-radius:20px;
+ text-align:left;
+}
+
+.card h3{margin-bottom:12px}
+.card p{color:#aab2c8;line-height:1.6;font-size:14px}
+
+footer{
+ padding:30px;
+ text-align:center;
+ color:#737d99;
+ border-top:1px solid #22283a;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+ <div class="logo">FLOT OS</div>
+ <div>
+  <a href="#features">Características</a>
+  <a href="#about">Proyecto</a>
+  <a href="../Feedback/">Feedback</a>
+ </div>
+</nav>
+
+<header class="hero">
+ <div class="tag">A NEW ANDROID EXPERIENCE</div>
+ <h1>Meet Flot OS.</h1>
+ <p>
+ Una nueva experiencia Android.
+ Diseño moderno, fluidez y personalización
+ en un sistema creado para la comunidad.
+ </p>
+ <a class="btn" href="#about">Descubrir Flot OS</a>
+ <a class="btn secondary" href="../Feedback/">Enviar opinión</a>
+</header>
+
+<section id="features">
+ <h2>Más que una interfaz.</h2>
+ <p class="subtitle">Una experiencia pensada para disfrutar Android.</p>
+
+ <div class="cards">
+  <div class="card">
+   <h3>Diseño moderno</h3>
+   <p>Una interfaz elegante, limpia y personalizable.</p>
+  </div>
+
+  <div class="card">
+   <h3>Control Center</h3>
+   <p>Accesos rápidos y controles en un solo lugar.</p>
+  </div>
+
+  <div class="card">
+   <h3>Rendimiento</h3>
+   <p>Buscamos una experiencia fluida y eficiente.</p>
+  </div>
+
+  <div class="card">
+   <h3>Comunidad</h3>
+   <p>Un proyecto que mejora con las opiniones de sus usuarios.</p>
+  </div>
+ </div>
+</section>
+
+<section id="about">
+ <h2>Construido para evolucionar.</h2>
+ <p class="subtitle">
+ Flot OS está en desarrollo. Estamos construyendo
+ algo nuevo, paso a paso.
+ </p>
+</section>
+
+<footer>
+ Flot OS © 2026 · Un proyecto independiente.
+</footer>
+
+</body>
+</html>
