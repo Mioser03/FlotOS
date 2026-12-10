@@ -40,3 +40,8 @@ Each supported device requires its own:
 - Termux for project management
 - Git for version control
 - Remote Linux environment for Android builds
+
+## Android platform
+- Base: Android 17
+- AOSP branch: android17-qpr2-release
+- Architecture: Unified mobile and tablet system
